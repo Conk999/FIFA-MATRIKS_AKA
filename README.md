@@ -7,8 +7,6 @@ Farrel Adi Irfani || 103012500200
 Robby Hidayat || 1030125106
 Fauzan Yusuf Habibie || 103012500302
 
-![Pengaturan benchmark, grafik waktu, dan tabel hasil](alamatkode)
-
 ## Bagaimana matriks dibentuk
 
 [FIFA Player Stats Database](https://www.kaggle.com/datasets/bryanb/fifa-player-stats-database) berisi 17.660 baris rating pemain. Ada 754 klub yang memenuhi syarat minimal 11 pemain. Kami memakai angka 11 agar setiap klub memiliki cukup pemain untuk membentuk satu kesebelasan. Indeks kekuatan bawaan menggabungkan rata-rata Overall 11 pemain berating tertinggi (55%), Overall seluruh skuad (20%), Potential 11 pemain tadi (15%), dan Special mereka setelah normalisasi (10%). Impor CSV memakai rata-rata Overall 11 pemain teratas.
