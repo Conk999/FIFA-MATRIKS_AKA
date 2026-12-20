@@ -7,7 +7,7 @@ Farrel Adi Irfani || 103012500200
 Robby Hidayat || 1030125106
 Fauzan Yusuf Habibie || 103012500302
 
-![Pengaturan benchmark, grafik waktu, dan tabel hasil](results/app_screenshot.png)
+![Pengaturan benchmark, grafik waktu, dan tabel hasil](alamatkode)
 
 ## Bagaimana matriks dibentuk
 
