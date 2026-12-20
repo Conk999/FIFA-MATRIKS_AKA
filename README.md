@@ -27,7 +27,3 @@ Ketika H dikalikan dengan H, setiap klub perantara B menyumbang H[A,B] × H[B,C]
 Simulasi FIFA menguji model di atas. Matriks padat memakai bobot logistik yang positif di luar diagonal. Input padat memberi beban tinggi, meskipun operasi Strassen masih dapat menghasilkan blok antara yang nol. Matriks nol memperlihatkan kondisi kerja minimum. Saat n melebihi 754, rating diulang untuk menguji skala. Klub yang diulang tidak menambah cakupan studi kasus.
 
 Strassen membagi ukuran sampai pangkat dua dan memakai loop biasa pada blok 16 × 16 atau lebih kecil untuk membatasi biaya pembagian blok kecil. Nilai 16 dipakai sebagai parameter tetap dalam eksperimen ini. Eksperimen belum mencari cutoff terbaik.
-
-Pada simulasi 754 klub, iteratif selesai sekitar 238 ms dan Strassen 974 ms. Strassen menambah padding hingga 1.024. Untuk matriks padat n = 1.024, Strassen mengurangi jumlah perkalian sekitar 55,1%, sementara alokasi, penyalinan, dan operasi blok turut memengaruhi waktu total. [CSV hasil](results/benchmark_table.csv) · [Grafik](results/charts/)
-
-Hasil yang disertakan diukur dengan Node.js 24.22.0 pada Windows build 26200, Intel Core i7-13650HX, dan RAM terdeteksi 11,71 GiB. Versi runtime serta konfigurasi perangkat tercatat di [hasil JSON](results/benchmark_results.json). Implementasi bersama untuk browser dan Node.js ada di [app/algorithms.js](app/algorithms.js). Hasil `npm test` mencakup perkalian dua matriks berbeda, angka negatif dan pecahan, matriks identitas, batas cutoff, dan verifikasi untuk tiga skenario.
