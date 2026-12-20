@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FIFA Matrix Lab · AKA IF-49-09</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="teams-data.js"></script>
+  <script defer src="algorithms.js"></script>
+  <script defer src="benchmark-worker.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#benchmark">Langsung ke benchmark</a>
+  <aside class="rail" aria-label="FIFA Matrix Lab">
+    <a class="brand" href="#benchmark">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span>FIFA Matrix Lab<small>Tugas Besar AKA</small></span>
+    </a>
+    <nav aria-label="Navigasi utama">
+      <a href="#benchmark"><span class="nav-icon nav-chart" aria-hidden="true"></span>Benchmark</a>
+      <a href="#results"><span class="nav-icon nav-table" aria-hidden="true"></span>Hasil uji</a>
+      <a href="#studi-kasus"><span class="nav-icon nav-matrix" aria-hidden="true"></span>Studi kasus</a>
+    </nav>
+    <div class="rail-meta">IF-49-09 <span aria-hidden="true">/</span> YRM</div>
+  </aside>
+
+  <main id="benchmark" class="frame">
+    <header class="intro">
+      <div>
+        <h1>Benchmark perkalian matriks</h1>
+        <p>Bandingkan algoritma iteratif dan Strassen untuk menghitung keunggulan transitif klub FIFA 23.</p>
+      </div>
+      <div class="dataset">
+        <div class="dataset-line">
+          <span id="kpi-source" class="source">Dataset FIFA 23 · Kaggle</span>
+          <input id="csv-upload-input" type="file" accept=".csv,text/csv" hidden>
+          <button id="btn-upload" class="button" type="button">Unggah CSV</button>
+        </div>
+        <p id="upload-status" class="upload-status" role="status" hidden></p>
+      </div>
+    </header>
+
+    <div class="summary" aria-label="Ringkasan data dan algoritma">
+      <div><span>Pemain di dataset</span><strong id="kpi-players">17.660</strong></div>
+      <div><span>Klub dengan ≥11 pemain</span><strong id="kpi-clubs">754</strong></div>
+      <div><span>Iteratif · kasus terburuk</span><strong class="iterative">Θ(n³)</strong></div>
+      <div><span>Strassen · kasus terburuk</span><strong class="recursive">Θ(n<sup>2,807</sup>)</strong></div>
+    </div>
+
+    <div class="workbench">
+      <aside class="card setup" aria-labelledby="setup-title">
+        <h2 id="setup-title">Atur benchmark</h2>
+
+        <fieldset>
+          <legend>Algoritma</legend>
+          <div class="segmented">
+            <button class="algo-btn" type="button" data-algo="both" aria-pressed="true">Keduanya</button>
+            <button class="algo-btn" type="button" data-algo="iterative" aria-pressed="false">Iteratif</button>
+            <button class="algo-btn" type="button" data-algo="recursive" aria-pressed="false">Strassen</button>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <label for="scenario-select">Skenario</label>
+          <select id="scenario-select">
+            <option value="fifa">Simulasi FIFA</option>
+            <option value="worst">Matriks padat</option>
+            <option value="best">Matriks nol</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="input-n">Ukuran matriks (n)</label>
+          <div class="size-field">
+            <input id="input-n" type="number" min="2" max="1024" step="1" value="64" aria-describedby="size-range">
+            <small id="size-range">2–1024 baris dan kolom</small>
+          </div>
+          <div class="presets" aria-label="Pilihan ukuran matriks" role="group">
+            <button class="preset-btn" type="button" data-n="8" aria-pressed="false">8</button>
+            <button class="preset-btn" type="button" data-n="16" aria-pressed="false">16</button>
+            <button class="preset-btn" type="button" data-n="32" aria-pressed="false">32</button>
+            <button class="preset-btn" type="button" data-n="64" aria-pressed="true">64</button>
+            <button class="preset-btn" type="button" data-n="128" aria-pressed="false">128</button>
+            <button class="preset-btn" type="button" data-n="256" aria-pressed="false">256</button>
+            <button class="preset-btn" type="button" data-n="512" aria-pressed="false">512</button>
+          </div>
+        </div>
+
+        <div class="run-actions">
+          <button id="btn-run" class="button button-primary" type="button"><span class="play" aria-hidden="true"></span><span id="btn-run-label">Jalankan n = 64</span></button>
+          <button id="btn-multi" class="button" type="button">Uji rentang 2–512</button>
+        </div>
+        <div id="progress-wrap" hidden>
+          <div class="progress-track" aria-hidden="true"><div id="progress-fill"></div></div>
+          <p id="progress-text" role="status"></p>
+        </div>
+      </aside>
+
+      <section class="card runtime" aria-labelledby="runtime-title">
+        <div class="card-header">
+          <div>
+            <h2 id="runtime-title">Waktu eksekusi</h2>
+            <p>Median per ukuran matriks (ms)</p>
+          </div>
+          <label class="scale-switch"><input id="toggle-log" type="checkbox"> Skala log</label>
+        </div>
+        <div class="legend"><span class="iterative">Iteratif</span><span class="recursive">Strassen</span></div>
+        <div class="chart-area"><svg id="chart-runtime" viewBox="0 0 560 260" role="img" aria-label="Grafik waktu eksekusi"></svg></div>
+        <p class="chart-note" id="chart-note"></p>
+      </section>
+    </div>
+
+    <section id="results" class="card results" aria-labelledby="results-title">
+      <div class="card-header">
+        <div>
+          <h2 id="results-title">Hasil pengujian</h2>
+          <p id="table-status-badge" aria-live="polite"></p>
+        </div>
+        <div class="actions">
+          <button id="btn-reset" class="button button-small" type="button">Reset hasil</button>
+          <button id="btn-export" class="button button-small" type="button">Ekspor CSV</button>
+        </div>
+      </div>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Tabel hasil pengujian yang dapat digulir">
+        <table class="benchmark-table">
+          <thead><tr><th scope="col">Ukuran</th><th scope="col">Skenario</th><th scope="col">Padding</th><th scope="col">Iteratif (ms)</th><th scope="col">Strassen (ms)</th><th scope="col">Rasio S/I</th><th scope="col">Perkalian (I)</th><th scope="col">Perkalian (S)</th><th scope="col">Panggilan rekursif</th><th scope="col">Verifikasi</th></tr></thead>
+          <tbody id="benchmark-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <details class="card operations">
+      <summary><span>Jumlah operasi perkalian</span><small id="ops-scale-badge">Skala linear</small></summary>
+      <div class="ops-content">
+        <div class="legend"><span class="iterative">Iteratif</span><span class="recursive">Strassen</span></div>
+        <div class="chart-area"><svg id="chart-ops" viewBox="0 0 560 260" role="img" aria-label="Grafik operasi perkalian"></svg></div>
+      </div>
+    </details>
+
+    <section id="studi-kasus" aria-labelledby="case-title">
+      <div class="section-heading">
+        <h2 id="case-title">Keunggulan antarklub</h2>
+        <p>Simulasi dari rating pemain FIFA 23. H memakai selisih kekuatan tim, sedangkan H² menjumlahkan keunggulan lewat klub perantara.</p>
+      </div>
+      <div class="case-grid">
+        <div class="card results">
+          <div class="card-header"><div><h3>Peringkat klub</h3><p id="ranking-info"></p></div></div>
+          <div class="table-wrap" tabindex="0" role="region" aria-label="Tabel peringkat klub yang dapat digulir">
+            <table class="ranking-table">
+              <thead><tr><th scope="col">Klub</th><th scope="col">Pemain terbaik</th><th scope="col">Rating</th><th scope="col">Langsung</th><th scope="col">Transitif</th><th scope="col">Gabungan</th></tr></thead>
+              <tbody id="ranking-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+        <div class="card heatmap">
+          <div class="card-header">
+            <div><h3 id="heatmap-title">Matriks transitif (H²)</h3><p>Hingga delapan klub pertama</p></div>
+            <div class="segmented" role="group" aria-label="Matriks yang ditampilkan">
+              <button class="matrix-toggle-btn" type="button" data-matrix="H" aria-label="Keunggulan langsung" aria-pressed="false">H</button>
+              <button class="matrix-toggle-btn" type="button" data-matrix="H2" aria-label="Keunggulan transitif" aria-pressed="true">H²</button>
+            </div>
+          </div>
+          <div id="heatmap-container" class="heatmap-scroll" tabindex="0" role="region" aria-label="Pratinjau matriks"></div>
+          <div class="heatmap-legend"><span>Rendah</span><i aria-hidden="true"></i><span>Tinggi</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="frame">
+    <span>Analisis Kompleksitas Algoritma · IF-49-09</span><span>Farrel Adi Irfani · Robby Hidayat · Fauzan Yusuf Habibie</span>
+  </div></footer>
+</body>
+</html>

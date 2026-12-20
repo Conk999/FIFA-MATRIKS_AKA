@@ -1,0 +1,1719 @@
+{
+  "generatedAt": "2026-12-20T13:42:17.112Z",
+  "nodeVersion": "v24.22.0",
+  "machine": {
+    "cpu": "13th Gen Intel(R) Core(TM) i7-13650HX",
+    "ramGiB": 11.71,
+    "platform": "win32",
+    "release": "10.0.26200"
+  },
+  "warmupsPerAlgorithm": 1,
+  "datasetClubsAvailable": 754,
+  "strassenCutoff": 16,
+  "inputSizes": [
+    2,
+    4,
+    8,
+    16,
+    32,
+    50,
+    64,
+    100,
+    128,
+    200,
+    256,
+    400,
+    512,
+    754,
+    1024
+  ],
+  "scenarios": {
+    "fifa": [
+      {
+        "n": 2,
+        "paddedN": 2,
+        "trials": 15,
+        "iterative": {
+          "meanMs": 0.0004,
+          "medianMs": 0.0003,
+          "minMs": 0.0002,
+          "maxMs": 0.0009,
+          "ops": {
+            "multiplications": 4,
+            "additions": 4,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 0.0003,
+          "medianMs": 0.0003,
+          "minMs": 0.0002,
+          "maxMs": 0.0004,
+          "ops": {
+            "multiplications": 4,
+            "additions": 4,
+            "recursiveCalls": 1
+          }
+        },
+        "recToIterRatio": 1
+      },
+      {
+        "n": 4,
+        "paddedN": 4,
+        "trials": 15,
+        "iterative": {
+          "meanMs": 0.0028,
+          "medianMs": 0.0022,
+          "minMs": 0.0018,
+          "maxMs": 0.0082,
+          "ops": {
+            "multiplications": 48,
+            "additions": 48,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 0.0052,
+          "medianMs": 0.0022,
+          "minMs": 0.0021,
+          "maxMs": 0.0334,
+          "ops": {
+            "multiplications": 48,
+            "additions": 48,
+            "recursiveCalls": 1
+          }
+        },
+        "recToIterRatio": 1
+      },
+      {
+        "n": 8,
+        "paddedN": 8,
+        "trials": 15,
+        "iterative": {
+          "meanMs": 0.0102,
+          "medianMs": 0.0095,
+          "minMs": 0.009,
+          "maxMs": 0.0149,
+          "ops": {
+            "multiplications": 304,
+            "additions": 304,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 0.0054,
+          "medianMs": 0.0015,
+          "minMs": 0.0012,
+          "maxMs": 0.0206,
+          "ops": {
+            "multiplications": 304,
+            "additions": 304,
+            "recursiveCalls": 1
+          }
+        },
+        "recToIterRatio": 0.16
+      },
+      {
+        "n": 16,
+        "paddedN": 16,
+        "trials": 15,
+        "iterative": {
+          "meanMs": 0.0059,
+          "medianMs": 0.0046,
+          "minMs": 0.0045,
+          "maxMs": 0.0206,
+          "ops": {
+            "multiplications": 2288,
+            "additions": 2288,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 0.0053,
+          "medianMs": 0.0047,
+          "minMs": 0.0045,
+          "maxMs": 0.0138,
+          "ops": {
+            "multiplications": 2288,
+            "additions": 2288,
+            "recursiveCalls": 1
+          }
+        },
+        "recToIterRatio": 1.02
+      },
+      {
+        "n": 32,
+        "paddedN": 32,
+        "trials": 15,
+        "iterative": {
+          "meanMs": 0.0363,
+          "medianMs": 0.0325,
+          "minMs": 0.0305,
+          "maxMs": 0.0723,
+          "ops": {
+            "multiplications": 18464,
+            "additions": 18464,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 0.0857,
+          "medianMs": 0.0606,
+          "minMs": 0.039,
+          "maxMs": 0.3445,
+          "ops": {
+            "multiplications": 20176,
+            "additions": 24784,
+            "recursiveCalls": 8
+          }
+        },
+        "recToIterRatio": 1.86
+      },
+      {
+        "n": 50,
+        "paddedN": 64,
+        "trials": 15,
+        "iterative": {
+          "meanMs": 0.0929,
+          "medianMs": 0.092,
+          "minMs": 0.086,
+          "maxMs": 0.1084,
+          "ops": {
+            "multiplications": 68750,
+            "additions": 68750,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 0.5589,
+          "medianMs": 0.5684,
+          "minMs": 0.494,
+          "maxMs": 0.6187,
+          "ops": {
+            "multiplications": 130064,
+            "additions": 180752,
+            "recursiveCalls": 57
+          }
+        },
+        "recToIterRatio": 6.18
+      },
+      {
+        "n": 64,
+        "paddedN": 64,
+        "trials": 15,
+        "iterative": {
+          "meanMs": 0.1749,
+          "medianMs": 0.1731,
+          "minMs": 0.1645,
+          "maxMs": 0.1963,
+          "ops": {
+            "multiplications": 144256,
+            "additions": 144256,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 0.7664,
+          "medianMs": 0.6496,
+          "minMs": 0.4609,
+          "maxMs": 1.4021,
+          "ops": {
+            "multiplications": 161264,
+            "additions": 211952,
+            "recursiveCalls": 57
+          }
+        },
+        "recToIterRatio": 3.75
+      },
+      {
+        "n": 100,
+        "paddedN": 128,
+        "trials": 7,
+        "iterative": {
+          "meanMs": 0.6535,
+          "medianMs": 0.6452,
+          "minMs": 0.6287,
+          "maxMs": 0.7123,
+          "ops": {
+            "multiplications": 551500,
+            "additions": 551500,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 4.0013,
+          "medianMs": 3.909,
+          "minMs": 3.7535,
+          "maxMs": 4.6129,
+          "ops": {
+            "multiplications": 964080,
+            "additions": 1392624,
+            "recursiveCalls": 400
+          }
+        },
+        "recToIterRatio": 6.06
+      },
+      {
+        "n": 128,
+        "paddedN": 128,
+        "trials": 7,
+        "iterative": {
+          "meanMs": 1.2272,
+          "medianMs": 1.1991,
+          "minMs": 1.1624,
+          "maxMs": 1.3757,
+          "ops": {
+            "multiplications": 1149440,
+            "additions": 1149440,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 4.5206,
+          "medianMs": 4.3162,
+          "minMs": 3.9383,
+          "maxMs": 5.5965,
+          "ops": {
+            "multiplications": 1222800,
+            "additions": 1651344,
+            "recursiveCalls": 400
+          }
+        },
+        "recToIterRatio": 3.6
+      },
+      {
+        "n": 200,
+        "paddedN": 256,
+        "trials": 7,
+        "iterative": {
+          "meanMs": 4.4668,
+          "medianMs": 4.4305,
+          "minMs": 4.3089,
+          "maxMs": 4.905,
+          "ops": {
+            "multiplications": 4308800,
+            "additions": 4308800,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 31.4335,
+          "medianMs": 31.5876,
+          "minMs": 27.4908,
+          "maxMs": 39.0812,
+          "ops": {
+            "multiplications": 6712128,
+            "additions": 9854784,
+            "recursiveCalls": 2570
+          }
+        },
+        "recToIterRatio": 7.13
+      },
+      {
+        "n": 256,
+        "paddedN": 256,
+        "trials": 4,
+        "iterative": {
+          "meanMs": 9.125,
+          "medianMs": 9.0736,
+          "minMs": 9.0202,
+          "maxMs": 9.3327,
+          "ops": {
+            "multiplications": 9067776,
+            "additions": 9067776,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 31.9292,
+          "medianMs": 31.839,
+          "minMs": 30.5761,
+          "maxMs": 33.4626,
+          "ops": {
+            "multiplications": 8692288,
+            "additions": 11987008,
+            "recursiveCalls": 2801
+          }
+        },
+        "recToIterRatio": 3.51
+      },
+      {
+        "n": 400,
+        "paddedN": 512,
+        "trials": 4,
+        "iterative": {
+          "meanMs": 36.9486,
+          "medianMs": 36.9934,
+          "minMs": 34.702,
+          "maxMs": 39.1056,
+          "ops": {
+            "multiplications": 34649200,
+            "additions": 34649200,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 207.3921,
+          "medianMs": 209.115,
+          "minMs": 197.0217,
+          "maxMs": 214.3167,
+          "ops": {
+            "multiplications": 44315872,
+            "additions": 65881312,
+            "recursiveCalls": 16234
+          }
+        },
+        "recToIterRatio": 5.65
+      },
+      {
+        "n": 512,
+        "paddedN": 512,
+        "trials": 4,
+        "iterative": {
+          "meanMs": 78.663,
+          "medianMs": 78.587,
+          "minMs": 72.342,
+          "maxMs": 85.136,
+          "ops": {
+            "multiplications": 72148480,
+            "additions": 72148480,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 193.1599,
+          "medianMs": 198.6754,
+          "minMs": 172.258,
+          "maxMs": 203.0307,
+          "ops": {
+            "multiplications": 57245408,
+            "additions": 81488096,
+            "recursiveCalls": 19608
+          }
+        },
+        "recToIterRatio": 2.53
+      },
+      {
+        "n": 754,
+        "paddedN": 1024,
+        "trials": 3,
+        "iterative": {
+          "meanMs": 242.6138,
+          "medianMs": 238.4673,
+          "minMs": 231.4514,
+          "maxMs": 257.9226,
+          "ops": {
+            "multiplications": 225204720,
+            "additions": 225204720,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 959.7465,
+          "medianMs": 974.3839,
+          "minMs": 909.8134,
+          "maxMs": 995.0421,
+          "ops": {
+            "multiplications": 266511728,
+            "additions": 389748080,
+            "recursiveCalls": 92205
+          }
+        },
+        "recToIterRatio": 4.09
+      },
+      {
+        "n": 1024,
+        "paddedN": 1024,
+        "trials": 3,
+        "iterative": {
+          "meanMs": 625.3983,
+          "medianMs": 623.4924,
+          "minMs": 618.9804,
+          "maxMs": 633.722,
+          "ops": {
+            "multiplications": 561593344,
+            "additions": 561593344,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 1226.7576,
+          "medianMs": 1219.9679,
+          "minMs": 1216.4589,
+          "maxMs": 1243.8461,
+          "ops": {
+            "multiplications": 421901056,
+            "additions": 596318464,
+            "recursiveCalls": 137257
+          }
+        },
+        "recToIterRatio": 1.96
+      }
+    ],
+    "worst": [
+      {
+        "n": 2,
+        "paddedN": 2,
+        "trials": 15,
+        "iterative": {
+          "meanMs": 0.0002,
+          "medianMs": 0.0001,
+          "minMs": 0.0001,
+          "maxMs": 0.0007,
+          "ops": {
+            "multiplications": 4,
+            "additions": 4,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 0.0001,
+          "medianMs": 0.0001,
+          "minMs": 0.0001,
+          "maxMs": 0.0005,
+          "ops": {
+            "multiplications": 4,
+            "additions": 4,
+            "recursiveCalls": 1
+          }
+        },
+        "recToIterRatio": 1
+      },
+      {
+        "n": 4,
+        "paddedN": 4,
+        "trials": 15,
+        "iterative": {
+          "meanMs": 0.0005,
+          "medianMs": 0.0005,
+          "minMs": 0.0003,
+          "maxMs": 0.0009,
+          "ops": {
+            "multiplications": 48,
+            "additions": 48,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 0.0005,
+          "medianMs": 0.0004,
+          "minMs": 0.0003,
+          "maxMs": 0.0007,
+          "ops": {
+            "multiplications": 48,
+            "additions": 48,
+            "recursiveCalls": 1
+          }
+        },
+        "recToIterRatio": 0.8
+      },
+      {
+        "n": 8,
+        "paddedN": 8,
+        "trials": 15,
+        "iterative": {
+          "meanMs": 0.0009,
+          "medianMs": 0.0009,
+          "minMs": 0.0008,
+          "maxMs": 0.0014,
+          "ops": {
+            "multiplications": 448,
+            "additions": 448,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 0.0009,
+          "medianMs": 0.0008,
+          "minMs": 0.0008,
+          "maxMs": 0.0015,
+          "ops": {
+            "multiplications": 448,
+            "additions": 448,
+            "recursiveCalls": 1
+          }
+        },
+        "recToIterRatio": 0.89
+      },
+      {
+        "n": 16,
+        "paddedN": 16,
+        "trials": 15,
+        "iterative": {
+          "meanMs": 0.0056,
+          "medianMs": 0.0049,
+          "minMs": 0.0048,
+          "maxMs": 0.0144,
+          "ops": {
+            "multiplications": 3840,
+            "additions": 3840,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 0.0051,
+          "medianMs": 0.0049,
+          "minMs": 0.0044,
+          "maxMs": 0.008,
+          "ops": {
+            "multiplications": 3840,
+            "additions": 3840,
+            "recursiveCalls": 1
+          }
+        },
+        "recToIterRatio": 1
+      },
+      {
+        "n": 32,
+        "paddedN": 32,
+        "trials": 15,
+        "iterative": {
+          "meanMs": 0.0412,
+          "medianMs": 0.041,
+          "minMs": 0.0389,
+          "maxMs": 0.0443,
+          "ops": {
+            "multiplications": 31744,
+            "additions": 31744,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 0.0575,
+          "medianMs": 0.0541,
+          "minMs": 0.0495,
+          "maxMs": 0.0718,
+          "ops": {
+            "multiplications": 27904,
+            "additions": 32512,
+            "recursiveCalls": 8
+          }
+        },
+        "recToIterRatio": 1.32
+      },
+      {
+        "n": 50,
+        "paddedN": 64,
+        "trials": 15,
+        "iterative": {
+          "meanMs": 0.1399,
+          "medianMs": 0.1388,
+          "minMs": 0.1315,
+          "maxMs": 0.1547,
+          "ops": {
+            "multiplications": 122500,
+            "additions": 122500,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 0.376,
+          "medianMs": 0.3719,
+          "minMs": 0.362,
+          "maxMs": 0.4011,
+          "ops": {
+            "multiplications": 172192,
+            "additions": 222880,
+            "recursiveCalls": 57
+          }
+        },
+        "recToIterRatio": 2.68
+      },
+      {
+        "n": 64,
+        "paddedN": 64,
+        "trials": 15,
+        "iterative": {
+          "meanMs": 0.3185,
+          "medianMs": 0.2917,
+          "minMs": 0.2672,
+          "maxMs": 0.5428,
+          "ops": {
+            "multiplications": 258048,
+            "additions": 258048,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 0.672,
+          "medianMs": 0.7449,
+          "minMs": 0.4177,
+          "maxMs": 0.8699,
+          "ops": {
+            "multiplications": 198400,
+            "additions": 249088,
+            "recursiveCalls": 57
+          }
+        },
+        "recToIterRatio": 2.55
+      },
+      {
+        "n": 100,
+        "paddedN": 128,
+        "trials": 7,
+        "iterative": {
+          "meanMs": 1.3424,
+          "medianMs": 1.1474,
+          "minMs": 0.9819,
+          "maxMs": 1.9588,
+          "ops": {
+            "multiplications": 990000,
+            "additions": 990000,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 3.7694,
+          "medianMs": 3.4219,
+          "minMs": 2.7556,
+          "maxMs": 6.5709,
+          "ops": {
+            "multiplications": 1172992,
+            "additions": 1601536,
+            "recursiveCalls": 400
+          }
+        },
+        "recToIterRatio": 2.98
+      },
+      {
+        "n": 128,
+        "paddedN": 128,
+        "trials": 7,
+        "iterative": {
+          "meanMs": 2.1188,
+          "medianMs": 2.1085,
+          "minMs": 2.0516,
+          "maxMs": 2.1923,
+          "ops": {
+            "multiplications": 2080768,
+            "additions": 2080768,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 3.4283,
+          "medianMs": 3.183,
+          "minMs": 2.9894,
+          "maxMs": 4.5986,
+          "ops": {
+            "multiplications": 1398016,
+            "additions": 1826560,
+            "recursiveCalls": 400
+          }
+        },
+        "recToIterRatio": 1.51
+      },
+      {
+        "n": 200,
+        "paddedN": 256,
+        "trials": 7,
+        "iterative": {
+          "meanMs": 8.5069,
+          "medianMs": 8.1836,
+          "minMs": 7.8997,
+          "maxMs": 10.3787,
+          "ops": {
+            "multiplications": 7960000,
+            "additions": 7960000,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 26.7509,
+          "medianMs": 25.8333,
+          "minMs": 19.8413,
+          "maxMs": 32.5586,
+          "ops": {
+            "multiplications": 8081664,
+            "additions": 11242752,
+            "recursiveCalls": 2598
+          }
+        },
+        "recToIterRatio": 3.16
+      },
+      {
+        "n": 256,
+        "paddedN": 256,
+        "trials": 4,
+        "iterative": {
+          "meanMs": 17.4604,
+          "medianMs": 17.6147,
+          "minMs": 16.7686,
+          "maxMs": 17.8436,
+          "ops": {
+            "multiplications": 16711680,
+            "additions": 16711680,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 25.8836,
+          "medianMs": 26.1845,
+          "minMs": 21.611,
+          "maxMs": 29.5542,
+          "ops": {
+            "multiplications": 9813760,
+            "additions": 13108480,
+            "recursiveCalls": 2801
+          }
+        },
+        "recToIterRatio": 1.49
+      },
+      {
+        "n": 400,
+        "paddedN": 512,
+        "trials": 4,
+        "iterative": {
+          "meanMs": 72.4216,
+          "medianMs": 72.2992,
+          "minMs": 65.8496,
+          "maxMs": 79.2383,
+          "ops": {
+            "multiplications": 63840000,
+            "additions": 63840000,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 164.6649,
+          "medianMs": 164.5265,
+          "minMs": 163.6575,
+          "maxMs": 165.949,
+          "ops": {
+            "multiplications": 56397568,
+            "additions": 78543616,
+            "recursiveCalls": 17032
+          }
+        },
+        "recToIterRatio": 2.28
+      },
+      {
+        "n": 512,
+        "paddedN": 512,
+        "trials": 4,
+        "iterative": {
+          "meanMs": 150.5201,
+          "medianMs": 149.43,
+          "minMs": 148.1794,
+          "maxMs": 155.0409,
+          "ops": {
+            "multiplications": 133955584,
+            "additions": 133955584,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 185.6124,
+          "medianMs": 185.1393,
+          "minMs": 182.9557,
+          "maxMs": 189.2151,
+          "ops": {
+            "multiplications": 68779264,
+            "additions": 93021952,
+            "recursiveCalls": 19608
+          }
+        },
+        "recToIterRatio": 1.24
+      },
+      {
+        "n": 754,
+        "paddedN": 1024,
+        "trials": 3,
+        "iterative": {
+          "meanMs": 469.6457,
+          "medianMs": 469.453,
+          "minMs": 456.3933,
+          "maxMs": 483.0907,
+          "ops": {
+            "multiplications": 428092548,
+            "additions": 428092548,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 967.5716,
+          "medianMs": 963.3827,
+          "minMs": 945.0681,
+          "maxMs": 994.2639,
+          "ops": {
+            "multiplications": 352844512,
+            "additions": 484430560,
+            "recursiveCalls": 100857
+          }
+        },
+        "recToIterRatio": 2.05
+      },
+      {
+        "n": 1024,
+        "paddedN": 1024,
+        "trials": 3,
+        "iterative": {
+          "meanMs": 1234.4618,
+          "medianMs": 1233.283,
+          "minMs": 1211.3133,
+          "maxMs": 1258.7891,
+          "ops": {
+            "multiplications": 1072693248,
+            "additions": 1072693248,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 1320.7233,
+          "medianMs": 1336.4945,
+          "minMs": 1276.9292,
+          "maxMs": 1348.7461,
+          "ops": {
+            "multiplications": 481703680,
+            "additions": 656121088,
+            "recursiveCalls": 137257
+          }
+        },
+        "recToIterRatio": 1.08
+      }
+    ],
+    "best": [
+      {
+        "n": 2,
+        "paddedN": 2,
+        "trials": 15,
+        "iterative": {
+          "meanMs": 0.0002,
+          "medianMs": 0.0001,
+          "minMs": 0.0001,
+          "maxMs": 0.0008,
+          "ops": {
+            "multiplications": 0,
+            "additions": 0,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 0.0001,
+          "medianMs": 0.0001,
+          "minMs": 0,
+          "maxMs": 0.0003,
+          "ops": {
+            "multiplications": 0,
+            "additions": 0,
+            "recursiveCalls": 1
+          }
+        },
+        "recToIterRatio": 1
+      },
+      {
+        "n": 4,
+        "paddedN": 4,
+        "trials": 15,
+        "iterative": {
+          "meanMs": 0.0005,
+          "medianMs": 0.0005,
+          "minMs": 0.0003,
+          "maxMs": 0.0007,
+          "ops": {
+            "multiplications": 0,
+            "additions": 0,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 0.0004,
+          "medianMs": 0.0003,
+          "minMs": 0.0002,
+          "maxMs": 0.0006,
+          "ops": {
+            "multiplications": 0,
+            "additions": 0,
+            "recursiveCalls": 1
+          }
+        },
+        "recToIterRatio": 0.6
+      },
+      {
+        "n": 8,
+        "paddedN": 8,
+        "trials": 15,
+        "iterative": {
+          "meanMs": 0.0006,
+          "medianMs": 0.0005,
+          "minMs": 0.0004,
+          "maxMs": 0.002,
+          "ops": {
+            "multiplications": 0,
+            "additions": 0,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 0.0004,
+          "medianMs": 0.0004,
+          "minMs": 0.0003,
+          "maxMs": 0.0009,
+          "ops": {
+            "multiplications": 0,
+            "additions": 0,
+            "recursiveCalls": 1
+          }
+        },
+        "recToIterRatio": 0.8
+      },
+      {
+        "n": 16,
+        "paddedN": 16,
+        "trials": 15,
+        "iterative": {
+          "meanMs": 0.0009,
+          "medianMs": 0.0009,
+          "minMs": 0.0007,
+          "maxMs": 0.0014,
+          "ops": {
+            "multiplications": 0,
+            "additions": 0,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 0.0009,
+          "medianMs": 0.0008,
+          "minMs": 0.0005,
+          "maxMs": 0.0026,
+          "ops": {
+            "multiplications": 0,
+            "additions": 0,
+            "recursiveCalls": 1
+          }
+        },
+        "recToIterRatio": 0.89
+      },
+      {
+        "n": 32,
+        "paddedN": 32,
+        "trials": 15,
+        "iterative": {
+          "meanMs": 0.0026,
+          "medianMs": 0.0026,
+          "minMs": 0.0023,
+          "maxMs": 0.0031,
+          "ops": {
+            "multiplications": 0,
+            "additions": 0,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 0.0029,
+          "medianMs": 0.0019,
+          "minMs": 0.0015,
+          "maxMs": 0.0164,
+          "ops": {
+            "multiplications": 0,
+            "additions": 0,
+            "recursiveCalls": 1
+          }
+        },
+        "recToIterRatio": 0.73
+      },
+      {
+        "n": 50,
+        "paddedN": 64,
+        "trials": 15,
+        "iterative": {
+          "meanMs": 0.0136,
+          "medianMs": 0.0114,
+          "minMs": 0.0053,
+          "maxMs": 0.0384,
+          "ops": {
+            "multiplications": 0,
+            "additions": 0,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 0.0254,
+          "medianMs": 0.0236,
+          "minMs": 0.0208,
+          "maxMs": 0.0393,
+          "ops": {
+            "multiplications": 0,
+            "additions": 0,
+            "recursiveCalls": 1
+          }
+        },
+        "recToIterRatio": 2.07
+      },
+      {
+        "n": 64,
+        "paddedN": 64,
+        "trials": 15,
+        "iterative": {
+          "meanMs": 0.0108,
+          "medianMs": 0.0093,
+          "minMs": 0.0077,
+          "maxMs": 0.0246,
+          "ops": {
+            "multiplications": 0,
+            "additions": 0,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 0.0063,
+          "medianMs": 0.006,
+          "minMs": 0.0055,
+          "maxMs": 0.0076,
+          "ops": {
+            "multiplications": 0,
+            "additions": 0,
+            "recursiveCalls": 1
+          }
+        },
+        "recToIterRatio": 0.65
+      },
+      {
+        "n": 100,
+        "paddedN": 128,
+        "trials": 7,
+        "iterative": {
+          "meanMs": 0.0197,
+          "medianMs": 0.0197,
+          "minMs": 0.0193,
+          "maxMs": 0.02,
+          "ops": {
+            "multiplications": 0,
+            "additions": 0,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 0.085,
+          "medianMs": 0.0784,
+          "minMs": 0.0671,
+          "maxMs": 0.1271,
+          "ops": {
+            "multiplications": 0,
+            "additions": 0,
+            "recursiveCalls": 1
+          }
+        },
+        "recToIterRatio": 3.98
+      },
+      {
+        "n": 128,
+        "paddedN": 128,
+        "trials": 7,
+        "iterative": {
+          "meanMs": 0.034,
+          "medianMs": 0.0339,
+          "minMs": 0.0299,
+          "maxMs": 0.039,
+          "ops": {
+            "multiplications": 0,
+            "additions": 0,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 0.0226,
+          "medianMs": 0.0221,
+          "minMs": 0.022,
+          "maxMs": 0.0244,
+          "ops": {
+            "multiplications": 0,
+            "additions": 0,
+            "recursiveCalls": 1
+          }
+        },
+        "recToIterRatio": 0.65
+      },
+      {
+        "n": 200,
+        "paddedN": 256,
+        "trials": 7,
+        "iterative": {
+          "meanMs": 0.1029,
+          "medianMs": 0.086,
+          "minMs": 0.0769,
+          "maxMs": 0.1552,
+          "ops": {
+            "multiplications": 0,
+            "additions": 0,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 0.4615,
+          "medianMs": 0.4072,
+          "minMs": 0.3283,
+          "maxMs": 0.8808,
+          "ops": {
+            "multiplications": 0,
+            "additions": 0,
+            "recursiveCalls": 1
+          }
+        },
+        "recToIterRatio": 4.73
+      },
+      {
+        "n": 256,
+        "paddedN": 256,
+        "trials": 4,
+        "iterative": {
+          "meanMs": 0.1943,
+          "medianMs": 0.1983,
+          "minMs": 0.137,
+          "maxMs": 0.2436,
+          "ops": {
+            "multiplications": 0,
+            "additions": 0,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 0.1125,
+          "medianMs": 0.116,
+          "minMs": 0.0956,
+          "maxMs": 0.1224,
+          "ops": {
+            "multiplications": 0,
+            "additions": 0,
+            "recursiveCalls": 1
+          }
+        },
+        "recToIterRatio": 0.58
+      },
+      {
+        "n": 400,
+        "paddedN": 512,
+        "trials": 4,
+        "iterative": {
+          "meanMs": 0.2467,
+          "medianMs": 0.2265,
+          "minMs": 0.2113,
+          "maxMs": 0.3224,
+          "ops": {
+            "multiplications": 0,
+            "additions": 0,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 3.0415,
+          "medianMs": 3.0485,
+          "minMs": 1.8868,
+          "maxMs": 4.1823,
+          "ops": {
+            "multiplications": 0,
+            "additions": 0,
+            "recursiveCalls": 1
+          }
+        },
+        "recToIterRatio": 13.46
+      },
+      {
+        "n": 512,
+        "paddedN": 512,
+        "trials": 4,
+        "iterative": {
+          "meanMs": 0.6091,
+          "medianMs": 0.6347,
+          "minMs": 0.3905,
+          "maxMs": 0.7764,
+          "ops": {
+            "multiplications": 0,
+            "additions": 0,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 0.2992,
+          "medianMs": 0.2755,
+          "minMs": 0.1935,
+          "maxMs": 0.4522,
+          "ops": {
+            "multiplications": 0,
+            "additions": 0,
+            "recursiveCalls": 1
+          }
+        },
+        "recToIterRatio": 0.43
+      },
+      {
+        "n": 754,
+        "paddedN": 1024,
+        "trials": 3,
+        "iterative": {
+          "meanMs": 3.0903,
+          "medianMs": 1.9196,
+          "minMs": 0.739,
+          "maxMs": 6.6122,
+          "ops": {
+            "multiplications": 0,
+            "additions": 0,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 8.393,
+          "medianMs": 6.802,
+          "minMs": 6.3496,
+          "maxMs": 12.0274,
+          "ops": {
+            "multiplications": 0,
+            "additions": 0,
+            "recursiveCalls": 1
+          }
+        },
+        "recToIterRatio": 3.54
+      },
+      {
+        "n": 1024,
+        "paddedN": 1024,
+        "trials": 3,
+        "iterative": {
+          "meanMs": 4.3024,
+          "medianMs": 3.2263,
+          "minMs": 2.5711,
+          "maxMs": 7.1098,
+          "ops": {
+            "multiplications": 0,
+            "additions": 0,
+            "recursiveCalls": 0
+          }
+        },
+        "recursive": {
+          "meanMs": 0.8564,
+          "medianMs": 0.8237,
+          "minMs": 0.7751,
+          "maxMs": 0.9704,
+          "ops": {
+            "multiplications": 0,
+            "additions": 0,
+            "recursiveCalls": 1
+          }
+        },
+        "recToIterRatio": 0.26
+      }
+    ]
+  },
+  "caseStudy": {
+    "top32RankingsTop15": [
+      {
+        "index": 0,
+        "name": "Manchester City",
+        "strength": 85.312,
+        "starPlayer": "K. De Bruyne",
+        "directScore": 29.5,
+        "transitiveScore": 422.25,
+        "combinedScore": 36.31
+      },
+      {
+        "index": 1,
+        "name": "FC Bayern München",
+        "strength": 85.032,
+        "starPlayer": "M. Neuer",
+        "directScore": 29.5,
+        "transitiveScore": 422.25,
+        "combinedScore": 36.31
+      },
+      {
+        "index": 2,
+        "name": "Paris Saint-Germain",
+        "strength": 84.903,
+        "starPlayer": "L. Messi",
+        "directScore": 29,
+        "transitiveScore": 408.5,
+        "combinedScore": 35.59
+      },
+      {
+        "index": 3,
+        "name": "Real Madrid CF",
+        "strength": 84.821,
+        "starPlayer": "K. Benzema",
+        "directScore": 28.5,
+        "transitiveScore": 395,
+        "combinedScore": 34.87
+      },
+      {
+        "index": 4,
+        "name": "Liverpool",
+        "strength": 84.417,
+        "starPlayer": "M. Salah",
+        "directScore": 27.5,
+        "transitiveScore": 366.5,
+        "combinedScore": 33.41
+      },
+      {
+        "index": 5,
+        "name": "FC Barcelona",
+        "strength": 84.386,
+        "starPlayer": "R. Lewandowski",
+        "directScore": 27,
+        "transitiveScore": 352.5,
+        "combinedScore": 32.69
+      },
+      {
+        "index": 6,
+        "name": "Inter",
+        "strength": 83.539,
+        "starPlayer": "N. Barella",
+        "directScore": 25,
+        "transitiveScore": 300,
+        "combinedScore": 29.84
+      },
+      {
+        "index": 7,
+        "name": "Chelsea",
+        "strength": 82.972,
+        "starPlayer": "N. Kanté",
+        "directScore": 22.5,
+        "transitiveScore": 243.5,
+        "combinedScore": 26.43
+      },
+      {
+        "index": 8,
+        "name": "Atlético de Madrid",
+        "strength": 82.801,
+        "starPlayer": "J. Oblak",
+        "directScore": 22.5,
+        "transitiveScore": 243.5,
+        "combinedScore": 26.43
+      },
+      {
+        "index": 9,
+        "name": "Juventus",
+        "strength": 82.663,
+        "starPlayer": "W. Szczęsny",
+        "directScore": 22,
+        "transitiveScore": 233,
+        "combinedScore": 25.76
+      },
+      {
+        "index": 10,
+        "name": "Tottenham Hotspur",
+        "strength": 82.499,
+        "starPlayer": "H. Kane",
+        "directScore": 22,
+        "transitiveScore": 233,
+        "combinedScore": 25.76
+      },
+      {
+        "index": 11,
+        "name": "AC Milan",
+        "strength": 82.298,
+        "starPlayer": "M. Maignan",
+        "directScore": 21,
+        "transitiveScore": 211.5,
+        "combinedScore": 24.41
+      },
+      {
+        "index": 12,
+        "name": "Borussia Dortmund",
+        "strength": 81.639,
+        "starPlayer": "M. Reus",
+        "directScore": 18,
+        "transitiveScore": 154,
+        "combinedScore": 20.48
+      },
+      {
+        "index": 13,
+        "name": "Sevilla FC",
+        "strength": 81.345,
+        "starPlayer": "M. Acuña",
+        "directScore": 17.5,
+        "transitiveScore": 146.25,
+        "combinedScore": 19.86
+      },
+      {
+        "index": 14,
+        "name": "Villarreal CF",
+        "strength": 81.284,
+        "starPlayer": "Parejo",
+        "directScore": 17.5,
+        "transitiveScore": 146.25,
+        "combinedScore": 19.86
+      }
+    ],
+    "sample8": {
+      "teams": [
+        {
+          "name": "Manchester City",
+          "strength": 85.312,
+          "starPlayer": "K. De Bruyne"
+        },
+        {
+          "name": "FC Bayern München",
+          "strength": 85.032,
+          "starPlayer": "M. Neuer"
+        },
+        {
+          "name": "Paris Saint-Germain",
+          "strength": 84.903,
+          "starPlayer": "L. Messi"
+        },
+        {
+          "name": "Real Madrid CF",
+          "strength": 84.821,
+          "starPlayer": "K. Benzema"
+        },
+        {
+          "name": "Liverpool",
+          "strength": 84.417,
+          "starPlayer": "M. Salah"
+        },
+        {
+          "name": "FC Barcelona",
+          "strength": 84.386,
+          "starPlayer": "R. Lewandowski"
+        },
+        {
+          "name": "Inter",
+          "strength": 83.539,
+          "starPlayer": "N. Barella"
+        },
+        {
+          "name": "Chelsea",
+          "strength": 82.972,
+          "starPlayer": "N. Kanté"
+        }
+      ],
+      "H": [
+        [
+          0,
+          0.5,
+          0.5,
+          0.5,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0.5,
+          0,
+          0.5,
+          0.5,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0.5,
+          0.5,
+          0,
+          0.5,
+          0.5,
+          1,
+          1,
+          1
+        ],
+        [
+          0.5,
+          0.5,
+          0.5,
+          0,
+          0.5,
+          0.5,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0.5,
+          0.5,
+          0,
+          0.5,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0.5,
+          0.5,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "H2": [
+        [
+          0.75,
+          0.5,
+          1,
+          1.5,
+          1.5,
+          1.75,
+          3.5,
+          4.5
+        ],
+        [
+          0.5,
+          0.75,
+          1,
+          1.5,
+          1.5,
+          1.75,
+          3.5,
+          4.5
+        ],
+        [
+          0.5,
+          0.5,
+          1,
+          1.25,
+          1.75,
+          1.5,
+          3,
+          4
+        ],
+        [
+          0.5,
+          0.5,
+          0.75,
+          1.25,
+          1.5,
+          1.75,
+          2.5,
+          3.5
+        ],
+        [
+          0.5,
+          0.5,
+          0.25,
+          0.5,
+          0.75,
+          0.75,
+          1.5,
+          2.5
+        ],
+        [
+          0.25,
+          0.25,
+          0.5,
+          0.25,
+          0.25,
+          0.5,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "rankings": [
+        {
+          "index": 0,
+          "name": "Manchester City",
+          "strength": 85.312,
+          "starPlayer": "K. De Bruyne",
+          "directScore": 5.5,
+          "transitiveScore": 14.25,
+          "combinedScore": 6.52
+        },
+        {
+          "index": 1,
+          "name": "FC Bayern München",
+          "strength": 85.032,
+          "starPlayer": "M. Neuer",
+          "directScore": 5.5,
+          "transitiveScore": 14.25,
+          "combinedScore": 6.52
+        },
+        {
+          "index": 2,
+          "name": "Paris Saint-Germain",
+          "strength": 84.903,
+          "starPlayer": "L. Messi",
+          "directScore": 5,
+          "transitiveScore": 12.5,
+          "combinedScore": 5.89
+        },
+        {
+          "index": 3,
+          "name": "Real Madrid CF",
+          "strength": 84.821,
+          "starPlayer": "K. Benzema",
+          "directScore": 4.5,
+          "transitiveScore": 11,
+          "combinedScore": 5.29
+        },
+        {
+          "index": 4,
+          "name": "Liverpool",
+          "strength": 84.417,
+          "starPlayer": "M. Salah",
+          "directScore": 3.5,
+          "transitiveScore": 6.5,
+          "combinedScore": 3.96
+        },
+        {
+          "index": 5,
+          "name": "FC Barcelona",
+          "strength": 84.386,
+          "starPlayer": "R. Lewandowski",
+          "directScore": 3,
+          "transitiveScore": 4.5,
+          "combinedScore": 3.32
+        },
+        {
+          "index": 6,
+          "name": "Inter",
+          "strength": 83.539,
+          "starPlayer": "N. Barella",
+          "directScore": 1,
+          "transitiveScore": 0,
+          "combinedScore": 1
+        },
+        {
+          "index": 7,
+          "name": "Chelsea",
+          "strength": 82.972,
+          "starPlayer": "N. Kanté",
+          "directScore": 0,
+          "transitiveScore": 0,
+          "combinedScore": 0
+        }
+      ]
+    }
+  }
+}
